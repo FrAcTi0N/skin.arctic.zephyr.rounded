@@ -280,6 +280,17 @@
                     <onclick>SetProperty(reloadskin,1,Home)</onclick>
                 </control>
 
+                <!-- SWITCH LIST / INFO (Seasons Info) -->
+
+                <control type="radiobutton" id="90446">
+                    <include>Def_Dialog_Menu_Button_Focus_Select</include>
+                    <label>$LOCALIZE[31071]</label>
+                    <selected>Skin.HasSetting(view.516.switch.plot.poster)</selected>
+                    <onclick>Skin.ToggleSetting(view.516.switch.plot.poster)</onclick>
+                    <visible>Control.IsVisible(516)</visible>
+                    <onclick>SetProperty(reloadskin,1,Home)</onclick>
+                </control>
+
                 <!-- TYPE LIST -->
 
                 <control type="button" id="90449">
